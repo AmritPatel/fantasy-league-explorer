@@ -3,6 +3,15 @@
   "season": 2026,
   "entries": [
     {
+      "key": "2026-week-13-20261210T232450Z",
+      "completedThrough": 13,
+      "observedAt": "2026-12-10T23:24:50.216Z",
+      "href": "weekly/snapshots/2026-week-13-20261210T232450Z.html",
+      "dataHref": "weekly/data/2026-week-13-20261210T232450Z.json",
+      "fingerprint": "d95e846ff5e7bd73b778c1e852bbbee7b6acac03d776d6301ab303a5f0f537ce",
+      "rosteredPlayers": 102
+    },
+    {
       "key": "2026-week-13-20261209T213528Z",
       "completedThrough": 13,
       "observedAt": "2026-12-09T21:35:28.573Z",
